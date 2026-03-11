@@ -1,0 +1,20 @@
+# Environment / secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Output (generated at runtime)
+output/
+
+# OS
+.DS_Store
+Thumbs.db
